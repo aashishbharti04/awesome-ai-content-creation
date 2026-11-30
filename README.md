@@ -56,6 +56,7 @@
 | **Luma Dream Machine** | Realistic motion clips | [lumalabs.ai](https://lumalabs.ai) |
 | **Synthesia** | AI avatar / spokesperson videos | [synthesia.io](https://www.synthesia.io) |
 | **HeyGen** | Talking-avatar & video translation | [heygen.com](https://www.heygen.com) |
+| **Seedance AI Video Generator** | Text-to-video and image-to-video in the browser, first clip free | [seeddance.io](https://www.seeddance.io/) |
 
 ## 🔊 Voice & Music
 | Tool | What it's great for | Link |
