@@ -72,6 +72,7 @@
 | **CapCut** | Fast social-video editing | [capcut.com](https://www.capcut.com) |
 | **Opus Clip** | Turn long videos into shorts | [opus.pro](https://www.opus.pro) |
 | **Canva** | Design + AI Magic Studio | [canva.com](https://www.canva.com) |
+| **Sekans** | Cutting silences and filler words out of long recordings (free, Windows) | [sekansmedia.com](https://sekansmedia.com) |
 
 ## ⚡ Productivity & Decks
 | Tool | What it's great for | Link |
