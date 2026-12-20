@@ -78,6 +78,7 @@
 |---|---|---|
 | **Notion AI** | Notes, docs, summaries | [notion.so](https://www.notion.so) |
 | **Gamma** | AI-generated slide decks | [gamma.app](https://gamma.app) |
+| ReMynd | Local photographic memory for your Mac and your AI agents. | [remyndai.com](https://remyndai.com) |
 
 ---
 
