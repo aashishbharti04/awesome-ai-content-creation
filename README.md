@@ -56,6 +56,7 @@
 | **Luma Dream Machine** | Realistic motion clips | [lumalabs.ai](https://lumalabs.ai) |
 | **Synthesia** | AI avatar / spokesperson videos | [synthesia.io](https://www.synthesia.io) |
 | **HeyGen** | Talking-avatar & video translation | [heygen.com](https://www.heygen.com) |
+| **Ace Data Cloud Maestro** | Narrated video drafts from a brief and reference media, with task-based revisions and metered generation | [studio.acedata.cloud](https://studio.acedata.cloud/maestro) |
 
 ## 🔊 Voice & Music
 | Tool | What it's great for | Link |
