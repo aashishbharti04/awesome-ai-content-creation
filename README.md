@@ -36,6 +36,7 @@
 | **Perplexity** | AI search with cited sources | [perplexity.ai](https://www.perplexity.ai) |
 | **Jasper** | Marketing & brand copy at scale | [jasper.ai](https://www.jasper.ai) |
 | **Copy.ai** | Quick ad/social copy | [copy.ai](https://www.copy.ai) |
+| **Sofia** | Drafting social captions from photos in WhatsApp | [sofia-post.com](https://www.sofia-post.com/en) |
 
 ## 🎨 Image Generation
 | Tool | What it's great for | Link |
