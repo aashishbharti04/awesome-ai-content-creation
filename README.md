@@ -54,6 +54,7 @@
 | **Runway** | Text-to-video, AI editing | [runwayml.com](https://runwayml.com) |
 | **Pika** | Stylized short AI video | [pika.art](https://pika.art) |
 | **Luma Dream Machine** | Realistic motion clips | [lumalabs.ai](https://lumalabs.ai) |
+| **GenPlenty** | Animating product photos with motion prompts | [genplenty.com](https://genplenty.com/) |
 | **Synthesia** | AI avatar / spokesperson videos | [synthesia.io](https://www.synthesia.io) |
 | **HeyGen** | Talking-avatar & video translation | [heygen.com](https://www.heygen.com) |
 
